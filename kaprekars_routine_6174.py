@@ -5,7 +5,7 @@ except EOFError:
 
 valid = n != ""
 
-if len(n) > 4 or n == 0:
+if len(n) > 4:
     print("Invalid")
 
 while len(n) < 4:
