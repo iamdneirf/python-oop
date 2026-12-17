@@ -11,7 +11,7 @@ if len(n) > 4 and valid:
 if valid:
     same = True
     for k in n:
-        if k == n:
+        if k != n[0]:
             same = False
     if same:
         valid = False
