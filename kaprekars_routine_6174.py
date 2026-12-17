@@ -3,6 +3,9 @@ try:
 except EOFError:
     n = ""
 
+if len(n) > 4 or n == 0:
+    print("Invalid")
+
 while len(n) < 4:
     n = '0' + n
 
