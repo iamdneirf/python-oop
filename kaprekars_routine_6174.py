@@ -9,6 +9,7 @@ if len(n) > 4 and valid:
     valid = False
 
 if valid:
+    same = True
     for k in n:
         if k == n:
             same = False
