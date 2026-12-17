@@ -5,8 +5,8 @@ except EOFError:
 
 valid = n != ""
 
-if len(n) > 4:
-    print("Invalid")
+if len(n) > 4 and valid:
+    valid = False
 
 if valid:
     for k in n:
