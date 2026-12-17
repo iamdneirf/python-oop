@@ -8,6 +8,13 @@ valid = n != ""
 if len(n) > 4:
     print("Invalid")
 
+if valid:
+    for k in n:
+        if k == n:
+            same = False
+    if same:
+        valid = False
+
 while len(n) < 4:
     n = '0' + n
 
