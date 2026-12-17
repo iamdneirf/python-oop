@@ -15,8 +15,9 @@ if valid:
     if same:
         valid = False
 
-while len(n) < 4:
-    n = '0' + n
+if valid:
+    while len(n) < 4:
+        n = '0' + n
 
 for ch in n:
     if ch not in "0123456789":
