@@ -5,8 +5,17 @@ except EOFError:
 
 valid = n != ""
 
+for ch in n:
+    if ch not in "0123456789":
+        valid = False
+        break
+
 if len(n) > 4 and valid:
     valid = False
+
+if valid:
+    while len(n) < 4:
+        n = '0' + n
 
 if valid:
     same = True
@@ -16,14 +25,8 @@ if valid:
     if same:
         valid = False
 
-if valid:
-    while len(n) < 4:
-        n = '0' + n
 
-for ch in n:
-    if ch not in "0123456789":
-        valid = False
-        break
+
 if valid:
     result = 0
 
