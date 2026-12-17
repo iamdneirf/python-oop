@@ -40,7 +40,7 @@ if valid:
         n = str(result)
         while len(n) < 4:
             n = '0' + n
-   
 
+    print(f"Steps: {step}")
 else:
     print("Invalid")
