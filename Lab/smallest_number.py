@@ -9,3 +9,9 @@ def min_number(text):
                 number[0], number[x] = number[x],number[0]
                 break
     return int("".join(number))
+
+try:
+    text = input().strip()
+    print(min_number(text))
+except EOFError:
+     pass
