@@ -1,4 +1,7 @@
 def max_product_pair(number):
+    if len(number) < 2:
+        return "Empty list"
+    
     best_pair = None
     best_product = None
     for i in range(len(number)):
