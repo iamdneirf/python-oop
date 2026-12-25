@@ -7,4 +7,11 @@ def max_product_pair(number):
             gradon = max(number[i],number[j])
             product = pikachu * gradon
 
-            
+            if (best_product is None or \
+                product > best_product or \
+                (product == best_product and (pikachu, gradon) < best_pair)):
+               best_product = product
+               best_pair = (pikachu, product) #tuple
+
+    return best_pair
+                
