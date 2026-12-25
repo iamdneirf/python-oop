@@ -11,7 +11,11 @@ def max_product_pair(number):
                 product > best_product or \
                 (product == best_product and (pikachu, gradon) < best_pair)):
                best_product = product
-               best_pair = (pikachu, product) #tuple
+               best_pair = (pikachu, gradon) #tuple
 
     return best_pair
-                
+
+try:
+    print(max_product_pair([1,5,-5,-1]))
+except EOFError:
+    pass
