@@ -1,14 +1,5 @@
 def count_chars(words, chars):
-    list_count = []
     chars = chars.lower()
-
-    for word in words:
-        count = 0
-        for letter in word.lower():
-            if letter in chars:
-                count += 1
-        list_count.append(count)
-
-    return list_count
+    return [sum(letter in chars for letter in word.lower()) for word in words]
 
 print(count_chars(["aaabbbccc","aabbcc","abb"],'b'))
