@@ -1,3 +1,3 @@
 def count_chars(words, chars):
-    count = 0
-    
+    list_count = []
+    chars = chars.lower()
