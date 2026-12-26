@@ -7,3 +7,5 @@ def only_english(text):
          return ""
     else:
          return only_eng
+
+print(only_english("hello,World"))
