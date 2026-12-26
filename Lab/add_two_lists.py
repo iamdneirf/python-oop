@@ -1,4 +1,7 @@
 def add_lists(x, y):
+    if (not isinstance(x,list)) or (not isinstance(y,list)):
+        return "Invalid"
+    
     distance = abs(len(x) - len(y))
     if len(x) < len(y):
         x = x + [0] * distance
