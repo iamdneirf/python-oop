@@ -1,5 +1,8 @@
 def only_english(text):
     only_eng = ""
+    if not isinstance(text, str):
+         return "Invalid"
+
     for letter in text:
             if ("A" <= letter <= "Z") or ("a" <= letter <= "z"):
                 only_eng += letter
