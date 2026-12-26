@@ -4,3 +4,6 @@ def add_lists(x, y):
         x = x + [0] * distance
     else:
         y = y + [0] * distance
+
+    result = [n1 + n2 for n1,n2 in zip(x,y)]
+    return result
