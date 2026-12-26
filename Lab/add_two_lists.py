@@ -10,3 +10,5 @@ def add_lists(x, y):
 
     result = [n1 + n2 for n1,n2 in zip(x,y)]
     return result
+
+print(add_lists([1,5,4],[6,5]))
